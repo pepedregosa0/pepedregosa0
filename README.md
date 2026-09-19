@@ -7,7 +7,7 @@
 Software engineer focused on **systems programming**, **computer graphics**, and **low-level memory architecture**. Passionate about squeezing performance out of bare-metal C and C++.
 - **Education:** BSc in Computer Engineering (UGR).
 - **Currently working on:** Algorithms, software rendering, Unix internals.
-- **Contact:** [jospedregosa21@gmail.com](mailto:josepedregosa21@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jose-pedregosa-garcia-153179385)
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/jose-pedregosa-garcia)
 
 ---
 
