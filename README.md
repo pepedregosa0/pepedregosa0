@@ -4,10 +4,10 @@
 
 ---
 
-I am a software developer specialized in low-level systems and memory management.
-- 🏛️ **Education:** BSc in Computer Engineering (ETSIIT) + 42 Cursus.
-- 🔭 **Currently working on:** Algorithms, low-level UI and Unix Systems
-- 📫 **Contact:** [jospedregosa21@gmail.com](mailto:josepedregosa21@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jose-pedregosa-garcia-153179385)
+Software engineer focused on **systems programming**, **computer graphics**, and **low-level memory architecture**. Passionate about squeezing performance out of bare-metal C and C++.
+- **Education:** BSc in Computer Engineering (UGR University of Granada).
+- **Currently working on:** Algorithms, software rendering, Unix internals.
+- **Contact:** [jospedregosa21@gmail.com](mailto:josepedregosa21@gmail.com) | [LinkedIn](https://www.linkedin.com/in/jose-pedregosa-garcia-153179385)
 
 ---
 
