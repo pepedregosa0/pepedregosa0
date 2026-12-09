@@ -11,7 +11,7 @@ Software engineer focused on **systems programming**, **computer graphics**, and
 
 ---
 
-### 🛠️ Languages & Tools
+### Languages & Tools
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=c,cpp,python,bash,git,github,vscode,linux,vim" />
